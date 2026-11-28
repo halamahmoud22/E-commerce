@@ -15,7 +15,7 @@ export default function CustomerLayout() {
                 <CustomerNavbar onOpenAuth={() => setAuthModalOpen(true)} />
 
                 {/* Main Content Area */}
-                <main className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6 py-6 w-full">
+                <main className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 py-6 w-full">
                     <Outlet context={{ openAuthModal: () => setAuthModalOpen(true) }} />
                 </main>
             </div>

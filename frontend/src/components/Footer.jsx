@@ -56,7 +56,7 @@ export default function Footer() {
         <footer className="mt-16 border-t border-slate-200/80 dark:border-[#292e42] bg-white dark:bg-[#1a1b26] text-slate-600 dark:text-[#9aa5ce] transition-colors">
             {/* Trust Badges Strip */}
             <div className="border-b border-slate-100 dark:border-[#292e42]">
-                <div className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6 py-6 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 py-6 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
                     {trustItems.map((item, idx) => {
                         const Icon = item.icon;
                         return (
@@ -79,7 +79,7 @@ export default function Footer() {
             </div>
 
             {/* Main Footer Columns */}
-            <div className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+            <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 py-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
                 {/* Brand Column */}
                 <div className="lg:col-span-4 space-y-4">
                     <Link to="/" className="inline-flex items-center gap-2.5 group">
@@ -202,7 +202,7 @@ export default function Footer() {
 
             {/* Bottom Copyright & Payment Methods */}
             <div className="border-t border-slate-100 dark:border-[#292e42] bg-slate-50/70 dark:bg-[#16161e]/80">
-                <div className="max-w-[1440px] mx-auto px-3 sm:px-5 lg:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-[#565f89]">
+                <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-10 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-[#565f89]">
                     <p className="font-semibold">{t('footer.rights')}</p>
 
                     <div className="flex items-center gap-2">
