@@ -94,4 +94,4 @@ npm run build
 
 ## License
 
-MIT
+All Rights Reserved — © 2026 Bazaar.
