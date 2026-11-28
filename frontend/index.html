@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bazaar</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('app_theme') || 'system';
+          var isDark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+            root.style.backgroundColor = '#16161e';
+            root.style.colorScheme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.style.backgroundColor = '#f0f1f4';
+            root.style.colorScheme = 'light';
+          }
+          var lang = localStorage.getItem('app_language') || 'ar';
+          var isAr = lang.indexOf('ar') === 0;
+          root.dir = isAr ? 'rtl' : 'ltr';
+          root.lang = isAr ? 'ar' : 'en';
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#f0f1f4] dark:bg-[#16161e] antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

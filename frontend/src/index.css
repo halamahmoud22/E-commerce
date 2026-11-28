@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Times New Roman", Times, Georgia, serif;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
+}
+
+@layer base {
+  :root {
+    /* Tokyo Night Day / Light palette */
+    --tn-bg-base: #f0f1f4;
+    --tn-bg-surface: #ffffff;
+    --tn-bg-elevated: #f5f6f9;
+    --tn-border: #d5d6db;
+    --tn-border-subtle: #e5e7eb;
+    --tn-text: #2e3440;
+    --tn-text-muted: #6172b0;
+    --tn-blue: #2e7de9;
+    --tn-purple: #9854f1;
+    --tn-green: #587539;
+    --tn-red: #f52a65;
+    --tn-amber: #b15c00;
+  }
+
+  html.dark {
+    /* Tokyo Night Dark palette */
+    --tn-bg-base: #16161e;
+    --tn-bg-surface: #1f2335;
+    --tn-bg-elevated: #24283b;
+    --tn-border: #292e42;
+    --tn-border-subtle: #1f2335;
+    --tn-text: #c0caf5;
+    --tn-text-muted: #9aa5ce;
+    --tn-blue: #7aa2f7;
+    --tn-purple: #bb9af7;
+    --tn-green: #9ece6a;
+    --tn-red: #f7768e;
+    --tn-amber: #e0af68;
+  }
+
+  html {
+    font-size: 17.5px;
+    color-scheme: light dark;
+  }
+
+  body {
+    font-family: "Times New Roman", Times, Georgia, serif;
+    background-color: var(--tn-bg-base);
+    color: var(--tn-text);
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button, input, select, textarea {
+    font-family: inherit;
+  }
+
+  /* Custom scrollbar for modern minimalist look */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+  html.dark ::-webkit-scrollbar-thumb {
+    background: #292e42;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+  html.dark ::-webkit-scrollbar-thumb:hover {
+    background: #3b4261;
+  }
+}
